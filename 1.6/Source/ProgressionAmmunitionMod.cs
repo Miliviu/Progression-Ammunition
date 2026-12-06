@@ -15,7 +15,7 @@ namespace ProgressionAmmunition
         public ProgressionAmmunitionMod(ModContentPack pack) : base(pack)
         {
             settings = GetSettings<ProgressionAmmunitionSettings>();
-            new Harmony("ProgressionAmmunitionMod").PatchAll();
+            new Harmony("ProgressionAmmunitionMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
 
         public override string SettingsCategory()
