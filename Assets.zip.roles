@@ -1,0 +1,13 @@
+Sounds/ChargeWeapon.ogg raw
+Sounds/ReloadArrows.ogg raw
+Textures/Things/Building/ProgressionAmmunition/AmmoBox/AmmoBox.png.dds.split image:Default
+Textures/Things/Building/ProgressionAmmunition/ArrowCage/ArrowCage.png.dds.split image:Default
+Textures/Things/Building/ProgressionAmmunition/ArrowCage/ArrowCage_m.png.dds.split image:Default
+Textures/Things/Building/ProgressionAmmunition/WeaponCharger/WeaponCharger.png.dds.split image:Default
+Textures/Things/Item/ProgressionAmmunition/AmmoRefill.png.dds.split image:Default
+Textures/Things/Item/ProgressionAmmunition/ArrowRefill.png.dds.split image:Default
+Textures/Things/Item/ProgressionAmmunition/ChargeRefill.png.dds.split image:Default
+Textures/UI/Genes/PA_AmmoOverclock.png.dds.split image:Default
+Textures/UI/Icons/ThingCategories/Ammo.png.dds.split image:Default
+Textures/UI/Issues/PA_AmmoHandling.png.dds.split image:Default
+Textures/UI/ReloadButton.png.dds.split image:Default

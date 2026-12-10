@@ -15,7 +15,7 @@ namespace ProgressionAmmunition
         public ProgressionAmmunitionMod(ModContentPack pack) : base(pack)
         {
             settings = GetSettings<ProgressionAmmunitionSettings>();
-            new Harmony("ProgressionAmmunitionMod").PatchAll();
+            new Harmony("ProgressionAmmunitionMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
 
         public override string SettingsCategory()
@@ -34,11 +34,20 @@ namespace ProgressionAmmunition
             listing.Begin(new Rect(0f, 0f, viewRect.width, 99999f));
             listing.CheckboxLabeled("PA_EnableMod".Translate(), ref settings.enableMod, "PA_EnableModDesc".Translate());
             listing.CheckboxLabeled("PA_OnlyColonistsUseAmmo".Translate(), ref settings.onlyColonistsUseAmmo, "PA_OnlyColonistsUseAmmoDesc".Translate());
+            if (!settings.onlyColonistsUseAmmo)
+            {
+                listing.CheckboxLabeled("PA_CanAIPawnsBringBackupWeapons".Translate(), ref settings.canAIPawnsBringBackupWeapons);
+            }
             listing.GapLine();
             listing.CheckboxLabeled("PA_ShowOnlyDrafted".Translate(), ref settings.showOnlyDrafted);
             listing.Gap();
             listing.CheckboxLabeled("PA_RefillBuildingsAreInfinite".Translate(), ref settings.refillBuildingsAreInfinite, "PA_RefillBuildingsAreInfiniteDesc".Translate());
+            if (!settings.refillBuildingsAreInfinite)
+            {
+                listing.CheckboxLabeled("PA_WeaponChargersAreInfinite".Translate(), ref settings.weaponChargersAreInfinite);
+            }
             listing.CheckboxLabeled("PA_AutoRefillWithConsumable".Translate(), ref settings.autoRefillWithConsumable);
+            listing.CheckboxLabeled("PA_AutoReloadInventoryWeapons".Translate(), ref settings.autoReloadInventoryWeapons, "PA_AutoReloadInventoryWeaponsDesc".Translate());
             listing.Gap();
             listing.CheckboxLabeled("PA_AddRefillBuildingsToScenarios".Translate(), ref settings.addRefillBuildingsToScenarios, "PA_AddRefillBuildingsToScenariosDesc".Translate());
             listing.GapLine();
